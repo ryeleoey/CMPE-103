@@ -1,0 +1,27 @@
+while True:
+    print("\n--- Select an Operation ---")
+    print("1. Multiplication (*)")
+    print("2. Addition (+)")
+    print("3. Subtraction (-)")
+    print("4. Division (/)")
+
+    choice = input('Enter choice (1-4): ')
+
+    if choice in ['1', '2', '3', '4']:
+        try: 
+            num1 = float(input("enter number:"))
+            num2 = float(input("enter number:"))
+        except ValueError:
+            print('Error: Invalid input. Please enter numeric values.')
+        
+        if choice == '1':
+            print("answer:", num1 * num2)
+        elif choice == "2":
+            print("answer:", num1 + num2)
+        elif choice == "3":
+            print("answer:", num1 - num2)
+        elif choice =="4":
+            if num2 != 0:
+                print("answer:", num1 / num2)
+            else: 
+                print('cannot divide by zero')
